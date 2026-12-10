@@ -1,1 +1,0 @@
-# sahas-mail-assets
